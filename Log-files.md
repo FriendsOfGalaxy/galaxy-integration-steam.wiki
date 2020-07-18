@@ -10,14 +10,25 @@ most commonly in `C:\\ProgramData\GOG.com\Galaxy\logs\`
     /Users/Shared/GOG.com/Galaxy/Logs
 
 ### How to attach log files in a bug report?
-In most cases it is enough to attach one, the newest** log file:
+Zip those files:
 
-    plugin-<plugin_name>-<guid>.log.txt
+    plugin-steam-*.log
+    GalaxyClient.log
 
-Make sure you do all reproduction steps just before attaching log file:
+if you have, also those:
+
+    plugin-steam-*.log.1
+    plugin-steam-*.log.2
+    GalaxyClient.log.0
+
+if you have big library, or over few thousands of achievements, add all files starting with `plugin-steam`.
+
+and upload in your github issue. 
+
+Make sure you do all reproduction steps just before attaching logs, for example;
 
 - if "install button" doesn't work, click it
 - if it crashes, just attach logs after a crash
-- if there are problems with achievements or imported games, restart Galaxy, and wait a few minutes
+- if there are problems with achievements or imported games, restart Galaxy, and wait about 5 minutes
 
 \** Logs are rolled. That means your newest plugin actions are written into `plugin-<plugin_name>-<guid>.log.txt`. When its size is about 5Mb, it's renamed to `plugin-<plugin_name>-<guid>.log.1`, previous `plugin-<plugin_name>-<guid>.log.1` renamed to `plugin-<plugin_name>-<guid>.log.2` ect.
