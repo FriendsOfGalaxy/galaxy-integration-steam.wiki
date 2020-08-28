@@ -3,7 +3,7 @@
 **Windows:**
 
     %programdata%\GOG.com\Galaxy\logs
-most commonly in `C:\\ProgramData\GOG.com\Galaxy\logs\`
+most commonly in `C:\ProgramData\GOG.com\Galaxy\logs\`
 
 **macOS:**
  
