@@ -12,16 +12,16 @@ most commonly in `C:\ProgramData\GOG.com\Galaxy\logs\`
 ### How to attach log files in a bug report?
 Zip those files:
 
-    plugin-steam-*.log
+    plugin-steam-ca27391f-2675-49b1-92c0-896d43afa4f8.log
     GalaxyClient.log
 
 if you have, also those:
 
-    plugin-steam-*.log.1
-    plugin-steam-*.log.2
+    plugin-steam-ca27391f-2675-49b1-92c0-896d43afa4f8.log.1
+    plugin-steam-ca27391f-2675-49b1-92c0-896d43afa4f8.log.2
     GalaxyClient.log.0
 
-if you have big library, or over few thousands of achievements, add all files starting with `plugin-steam`.
+if you have big library, or over a few thousands of achievements, add ALL files starting with `plugin-steam`.
 
 and upload in your github issue. 
 
