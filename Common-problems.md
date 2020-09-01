@@ -1,3 +1,9 @@
+## Plugin is "Offline. Retry" after some time
+
+Known issue. See 
+- https://github.com/FriendsOfGalaxy/galaxy-integration-steam/issues/74
+- https://github.com/FriendsOfGalaxy/galaxy-integration-steam/issues/81
+
 ## Some games are missing
 - restart Galaxy or click "Sync integrations" button in cogwheel menu
 - wait a minute or two
