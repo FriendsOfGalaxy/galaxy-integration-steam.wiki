@@ -1,4 +1,4 @@
-## Plugin is "Offline. Retry" after some time
+## Plugin looses connection frequently
 
 Known issue. See 
 - https://github.com/FriendsOfGalaxy/galaxy-integration-steam/issues/74
