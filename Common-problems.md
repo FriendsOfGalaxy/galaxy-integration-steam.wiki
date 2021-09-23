@@ -1,4 +1,4 @@
-## Plugin looses connection frequently
+## Plugin loses connection frequently
 
 Known issue. See 
 - https://github.com/FriendsOfGalaxy/galaxy-integration-steam/issues/74
